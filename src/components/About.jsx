@@ -67,7 +67,7 @@ const About = () => {
             <div className="relative w-64 h-64 md:w-80 md:h-80">
               <div className="absolute inset-0 bg-accent rounded-2xl transform rotate-6 opacity-20"></div>
               <div className="absolute inset-0 bg-primary rounded-2xl transform -rotate-3 shadow-xl overflow-hidden flex items-center justify-center">
-                <span className="text-white/50 text-xl">Photo Placeholder</span>
+                <img src={`${import.meta.env.BASE_URL}assets/img/foto-me.png`} alt="Foto profil" className="w-full h-full object-cover" />
               </div>
             </div>
           </motion.div>

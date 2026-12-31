@@ -19,8 +19,8 @@ const Portfolio = () => {
       category: 'Web Application',
       description: 'Information System Academic for manage student and lecturer academic data.',
       tech: ['React', 'Tailwind CSS', 'Laravel', 'MySQL'],
-      image: '/assets/img/dashboard-siakad.png',
-      images: ['/assets/img/login-siakad.png', '/assets/img/dashboard-siakad.png', '/assets/img/lecturer-list-siakad.png', '/assets/img/grade-input-siakad.png']
+      image: '/assets/img/academic-information-system/dashboard-siakad.png',
+      images: ['/assets/img/academic-information-system/login-siakad.png', '/assets/img/academic-information-system/dashboard-siakad.png', '/assets/img/academic-information-system/lecturer-list-siakad.png', '/assets/img/academic-information-system/grade-input-siakad.png']
     },
     {
       id: 2,
@@ -68,6 +68,8 @@ const Portfolio = () => {
       images: ['Property Map UI', 'Listing Detail UI', 'Agent Dashboard UI']
     }
   ];
+  
+  
 
   return (
     <section id="portfolio" className="py-24 bg-white">
